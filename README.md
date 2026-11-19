@@ -3,8 +3,11 @@
 [![Chat on Discord](https://img.shields.io/discord/906246067773923490)](https://discord.gg/EkQhJFsBu6)
 [![View nuget packages](https://img.shields.io/nuget/v/Singulink.Enums.svg)](https://www.nuget.org/packages/Singulink.Enums/)
 [![Build and Test](https://github.com/Singulink/Singulink.Enums/workflows/build%20and%20test/badge.svg)](https://github.com/Singulink/Singulink.Enums/actions?query=workflow%3A%22build+and+test%22)
+[![View documentation](https://img.shields.io/badge/View-Documentation-blue)](https://www.singulink.com/Docs/Singulink.Enums/)
 
 **Singulink Enums** is a tiny (~30KB), highly optimized library with full AOT support that provides generic operations and extension methods for enumeration types. It contains a comprehensive set of the most common enumeration "must haves" that are missing from the .NET runtime. The effect on runtime memory footprint has been pushed to the bare minimum while still supporting common scenarios in the most efficient way possible.
+
+**Documentation**: the fully documented API is on the [project documentation site](https://www.singulink.com/Docs/Singulink.Enums/api/Singulink.Enums.html).
 
 ### About Singulink
 
@@ -22,8 +25,6 @@ The package is available on NuGet - simply install the `Singulink.Enums` package
 - Mono / Xamarin
 
 ## API
-
-You can view the fully documented API on the [project documentation site](https://www.singulink.com/Docs/Singulink.Enums/api/Singulink.Enums.html).
 
 The main classes of interest are:
 1. `Enum<T>` - Static generic helper properties and methods when the enum type needs to specified, i.e. for parsing.
@@ -167,3 +168,7 @@ The `AsString` methods have been renamed to `ToString` so that the library's str
 Calling `ToString()` with no parameters on an enum value always calls the built-in method, not the library's extension method. The library's conversion must be selected by passing a format or split options. The only difference in output between the built-in method and `ToString(EnumFormat.Name)` is for flags values that contain undefined flags: the built-in method returns the whole value as a number, whereas this library appends the undefined remainder after the defined flags.
 
 v3.0 also adds `EnumFormat` for converting to/from strings using names from the `[Display]`, `[Description]` or `[EnumMember]` attributes, and `Enum<T>.GetAttribute<TAttribute>()` for getting attributes applied to enum values. See the usage section above for examples.
+
+## Further Reading
+
+You can view the fully documented API on the [project documentation site](https://www.singulink.com/Docs/Singulink.Enums/api/Singulink.Enums.html).
